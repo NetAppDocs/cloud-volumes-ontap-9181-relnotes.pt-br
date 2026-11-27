@@ -20,6 +20,17 @@ Para saber sobre os recursos do Cloud Volumes ONTAP que foram introduzidos nas v
 
 
 
+[[9-18-1p8hf1-2-november-2026]]
+== 9.18.1P8HF1 (2 de novembro de 2026)
+
+O patch 9.18.1P8HF1 já está disponível para o Cloud Volumes ONTAP para todos os provedores de nuvem. Este patch é compatível com o ONTAP hotfix para 9.18.1.
+
+Nos seus sistemas Cloud Volumes ONTAP, o Console pode solicitar que você atualize para este hotfix. No entanto, este hotfix é compatível apenas quando a versão do agente do Console é 4.12.0 ou posterior. Se a versão do agente do Console for anterior a 4.12.0, ignore a solicitação.
+
+link:https://docs.netapp.com/us-en/console-setup-admin/whats-new.html#console-agent-4-12-0["Agente do Console 4.12.0"^]
+
+
+
 [[9-18-1-p8-30-october-2026]]
 == 9.18.1 P8 (30 de outubro de 2026)
 
